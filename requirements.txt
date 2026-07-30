@@ -6,4 +6,12 @@ plotly
 requests
 sqlalchemy
 scipy
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+requests
+sqlalchemy
+scipy
 jupyter

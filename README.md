@@ -7,15 +7,32 @@ This project was completed as part of my Data Analytics Internship at BlueStocks
 
 The main goal of this project is to analyze mutual fund data and present it in a simple and interactive way. I used Python to clean and process the data, stored it in a SQLite database, and created dashboards in Power BI to visualize important insights such as NAV trends, AUM, SIP inflows, and benchmark performance.
 
-## Technologies Used
 
+
+## Tools Used
 - Python
 - Pandas
 - NumPy
 - SQLite
-- SQL
-- Microsoft Power BI
-- Visual Studio Code
+- Seaborn
+- Plotly
+- Matplotlib
+
+## Dataset
+- 10 Mutual Fund datasets
+- SQLite database
+
+## Features
+- Data Cleaning
+- SQL Analysis
+- EDA
+- 15+ Visualizations
+- Interactive Charts
+
+## Outputs
+- EDA_Analysis.ipynb
+- PNG Charts
+- SQLite Database
 
 ## Project Workflow
 

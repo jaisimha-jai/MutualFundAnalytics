@@ -6,6 +6,28 @@ This project was completed as part of my Data Analytics Internship at BlueStocks
 
 The project analyzes mutual fund data using Python, SQL, SQLite, and data visualization techniques. It includes data cleaning, exploratory data analysis (EDA), and interactive visualizations to provide insights into NAV trends, AUM growth, SIP inflows, portfolio allocation, and investor demographics.
 
+## Overview
+This project analyzes mutual fund data using Python and Power BI.
+
+## Features
+- Risk Metrics (VaR, CVaR, Sharpe)
+- Investor Analysis
+- Fund Recommendation System
+- Dashboard Visualization
+
+## How to Run
+1. Install requirements:
+   pip install pandas numpy matplotlib
+
+2. Run pipeline:
+   python run_pipeline.py
+
+## Dashboard
+Open Power BI file to view dashboard.
+
+## Data
+Stored in /data folder
+
 ## Technologies Used
 
 - Python
